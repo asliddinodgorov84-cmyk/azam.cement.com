@@ -1,0 +1,59 @@
+:root {
+  --font-sans: 'Manrope', 'Segoe UI', sans-serif;
+  --font-display: 'Newsreader', 'Georgia', serif;
+
+  --bg-deep: #0e1012;
+  --bg-mid: #15181c;
+  --surface: rgba(28, 32, 38, 0.72);
+  --surface-inset: rgba(14, 16, 20, 0.65);
+  --border: rgba(255, 255, 255, 0.08);
+  --border-subtle: rgba(255, 255, 255, 0.05);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text: #f2eee6;
+  --text-muted: #c4bdb2;
+  --text-soft: #8d877d;
+
+  --accent: #e0bf86;
+  --accent-soft: rgba(224, 191, 134, 0.12);
+
+  --radius: 1.15rem;
+  --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.28);
+
+  color-scheme: dark;
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  background:
+    linear-gradient(165deg, #12151a 0%, var(--bg-deep) 42%, #101316 100%);
+  color: var(--text);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
